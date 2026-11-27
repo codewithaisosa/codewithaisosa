@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Aisosa Evbagharu</h1>
-<h3 align="center">Self-Taught Frontend Web Developer | Building Responsive & User-Focused Web Experiences from Nigeria</h3>
+<h2 align="center">Frontend Web Developer | Building Responsive & User-Focused Web Experiences from Nigeria</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=codewithaisosa&label=Profile%20views&color=0e75b6&style=flat" alt="codewithaisosa" /> </p>
 
